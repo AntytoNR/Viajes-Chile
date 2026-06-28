@@ -13,19 +13,23 @@
 
 /*Estilo para section "Quienes Somos" y "Destacados"*/
 .section-content,
-.section-title {
+.section-title,
+.form-content,
+.form-title {
     background-color: black;
     color: #FFFFFF;
     font-weight: 300;
 }
 
-.icon {
+.icon,
+.footer-icons {
     color: #FFFFFF;
     padding-right: 5px;
 }
 
-.section-icon,
-.btn-color {
+.section-box,
+.btn-color,
+.footer-box {
     background-color: #0dcaf0;
 }
 
@@ -36,3 +40,10 @@
 .card-title {
     font-weight: 300;
 }
+
+/*Estilo para footer*/
+.footer-text {
+    color: #FFFFFF;
+    font-size: 20px;
+}
+
