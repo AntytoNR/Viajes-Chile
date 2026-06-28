@@ -16,10 +16,23 @@
 .section-title {
     background-color: black;
     color: #FFFFFF;
-    font-weight: lighter;
+    font-weight: 300;
 }
 
 .icon {
     color: #FFFFFF;
     padding-right: 5px;
+}
+
+.section-icon,
+.btn-color {
+    background-color: #0dcaf0;
+}
+
+.card-img-top {
+    height: 177px;
+}
+
+.card-title {
+    font-weight: 300;
 }
