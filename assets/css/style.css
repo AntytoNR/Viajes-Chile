@@ -10,3 +10,16 @@
 .navbar-img {
     width: 30px;
 }
+
+/*Estilo para section "Quienes Somos" y "Destacados"*/
+.section-content,
+.section-title {
+    background-color: black;
+    color: #FFFFFF;
+    font-weight: lighter;
+}
+
+.icon {
+    color: #FFFFFF;
+    padding-right: 5px;
+}
